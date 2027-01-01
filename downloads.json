@@ -1,31 +1,31 @@
 {
   "schema": 1,
-  "asOf": "2026-12-31T06:18:04.168Z",
+  "asOf": "2027-01-01T06:18:03.512Z",
   "total": {
-    "value": 30149,
+    "value": 30233,
     "label": "downloads (npm, PyPI, VS Code Marketplace)",
     "since": "2026-08-12",
     "definition": "Package downloads counted by each registry. Homebrew, Scoop, plugins and CI installs use npm and are inside the npm count."
   },
   "channels": {
     "npm": {
-      "value": 28040,
-      "fetchedAt": "2026-12-31T06:18:04.168Z",
+      "value": 28119,
+      "fetchedAt": "2027-01-01T06:18:03.512Z",
       "stale": false,
       "since": "2026-08-12",
-      "window": "2026-08-12..2026-12-30",
+      "window": "2026-08-12..2026-12-31",
       "url": "https://api.npmjs.org/downloads/range/2026-08-12:<yesterday>/@shield-agent/kya"
     },
     "pypi": {
-      "value": 1926,
-      "fetchedAt": "2026-12-31T06:18:04.168Z",
+      "value": 1928,
+      "fetchedAt": "2027-01-01T06:18:03.512Z",
       "stale": false,
       "field": "without_mirrors",
       "url": "https://pypistats.org/api/packages/shield-kya/overall"
     },
     "vscode": {
-      "value": 183,
-      "fetchedAt": "2026-12-31T06:18:04.168Z",
+      "value": 186,
+      "fetchedAt": "2027-01-01T06:18:03.512Z",
       "stale": false,
       "field": "downloadCount",
       "url": "https://marketplace.visualstudio.com/items?itemName=shield-agent.shield-kya"
@@ -55,11 +55,11 @@
   ],
   "adoption": {
     "floor": 50,
-    "asOf": "2026-12-31T06:18:04.168Z",
+    "asOf": "2027-01-01T06:18:03.512Z",
     "metrics": {
       "kyaActionRepos": {
         "value": null,
-        "measuredAt": "2026-12-31T06:18:04.168Z",
+        "measuredAt": "2027-01-01T06:18:03.512Z",
         "source": "GitHub API, public counts, code search (approximate)",
         "stale": false,
         "hidden": "below-floor",
@@ -67,7 +67,7 @@
       },
       "kyaActionStars": {
         "value": null,
-        "measuredAt": "2026-12-31T06:18:04.168Z",
+        "measuredAt": "2027-01-01T06:18:03.512Z",
         "source": "GitHub API, public counts",
         "stale": false,
         "hidden": "below-floor",
@@ -75,7 +75,7 @@
       },
       "kyaActionForks": {
         "value": null,
-        "measuredAt": "2026-12-31T06:18:04.168Z",
+        "measuredAt": "2027-01-01T06:18:03.512Z",
         "source": "GitHub API, public counts",
         "stale": false,
         "hidden": "below-floor",
@@ -83,7 +83,7 @@
       },
       "kyaDevcontainerStars": {
         "value": null,
-        "measuredAt": "2026-12-31T06:18:04.168Z",
+        "measuredAt": "2027-01-01T06:18:03.512Z",
         "source": "GitHub API, public counts",
         "stale": false,
         "hidden": "below-floor",
@@ -91,7 +91,7 @@
       },
       "kyaDevcontainerForks": {
         "value": null,
-        "measuredAt": "2026-12-31T06:18:04.168Z",
+        "measuredAt": "2027-01-01T06:18:03.512Z",
         "source": "GitHub API, public counts",
         "stale": false,
         "hidden": "below-floor",
